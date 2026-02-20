@@ -1,0 +1,8 @@
+---
+galaxy_info:
+  author: jenny
+  description: Deploy quiz-ansible Node.js app on Debian/Ubuntu and RedHat/Rocky hosts.
+  license: MIT
+  min_ansible_version: "2.12"
+
+dependencies: []
